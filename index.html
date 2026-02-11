@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colors of the Rainbow</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, serif;
+      background: #1a1a2e;
+      color: #eee;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(135deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8f00ff);
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: transparent;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+
+    .timeline-note {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: #16213e;
+      border-left: 4px solid #e94560;
+      border-radius: 4px;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    .timeline-note h2 {
+      margin-bottom: 0.5rem;
+      color: #e94560;
+    }
+
+    .colors {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem 4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .color-card {
+      display: flex;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #16213e;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .color-swatch {
+      width: 140px;
+      min-height: 200px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    .color-info {
+      padding: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .color-info h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .color-info .subtitle {
+      font-size: 0.85rem;
+      opacity: 0.6;
+      margin-bottom: 0.75rem;
+    }
+
+    .color-info p {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    .color-info ul {
+      margin-top: 0.5rem;
+      padding-left: 1.2rem;
+      color: #ccc;
+      font-size: 0.93rem;
+    }
+
+    .color-info ul li { margin-bottom: 0.25rem; }
+
+    .order-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      padding: 0.15rem 0.6rem;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      margin-left: 0.5rem;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 600px) {
+      .color-card { flex-direction: column; }
+      .color-swatch { width: 100%; min-height: 80px; }
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Colors of the Rainbow</h1>
+  <p>The seven colors identified by Isaac Newton in 1672</p>
+</header>
+
+<div class="timeline-note">
+  <h2>Which color was named first?</h2>
+  <p>Across languages, color terms tend to emerge in a consistent order, described by Berlin &amp; Kay (1969): <strong>black</strong> and <strong>white</strong> come first, then <strong>red</strong>, then <strong>yellow</strong> or <strong>green</strong>, then <strong>blue</strong>, and finally others like <strong>orange</strong> and <strong>violet</strong>. Among rainbow colors, <strong>red</strong> is the earliest named in nearly every language on Earth. The word "orange" for a color only entered English around the 16th century &mdash; before that, people called it "geoluhread" (yellow-red).</p>
+</div>
+
+<div class="colors">
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#ff0000;">&#127993;</div>
+    <div class="color-info">
+      <h2 style="color:#ff4444;">Red <span class="order-badge">Named 1st among rainbow colors</span></h2>
+      <div class="subtitle">Wavelength: ~620&ndash;750 nm &middot; Hex: #FF0000</div>
+      <p>Red is the outermost color of the rainbow and has the longest wavelength of visible light. It is the first color humans historically named (after black and white) and appears in the oldest cave paintings, dating back over 40,000 years.</p>
+      <ul>
+        <li>The oldest pigment: red ochre was used by early humans as far back as 100,000 years ago.</li>
+        <li>Red light bends the least when passing through a prism.</li>
+        <li>Many cultures associate red with danger, passion, or vitality.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#ff7f00;">&#127818;</div>
+    <div class="color-info">
+      <h2 style="color:#ff9f33;">Orange <span class="order-badge">Named last (~16th century in English)</span></h2>
+      <div class="subtitle">Wavelength: ~590&ndash;620 nm &middot; Hex: #FF7F00</div>
+      <p>Orange is named after the fruit, not the other way around. Before the word entered English (from Spanish <em>naranja</em>), this color was simply called "yellow-red." It was one of the last basic color terms to appear in English.</p>
+      <ul>
+        <li>The fruit came to Europe via Arabic trade routes; the color name followed.</li>
+        <li>Orange pigments were historically hard to produce, making them rare in early art.</li>
+        <li>It sits between the two warmest colors in the spectrum.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#ffdd00;">&#127774;</div>
+    <div class="color-info">
+      <h2 style="color:#ffdd00;">Yellow <span class="order-badge">Named 2nd or 3rd</span></h2>
+      <div class="subtitle">Wavelength: ~570&ndash;590 nm &middot; Hex: #FFDD00</div>
+      <p>Yellow is the most luminous color in the spectrum and the most visible to the human eye. Yellow ochre pigment was among the earliest used in art. Across many languages, yellow is typically the third or fourth color term to emerge.</p>
+      <ul>
+        <li>Yellow ochre appears in cave paintings at Lascaux (~17,000 years old).</li>
+        <li>The human eye has peak sensitivity near yellow-green wavelengths.</li>
+        <li>Many warning signs use yellow because of its high visibility.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#00cc00;">&#127807;</div>
+    <div class="color-info">
+      <h2 style="color:#44dd44;">Green <span class="order-badge">Named 3rd or 4th</span></h2>
+      <div class="subtitle">Wavelength: ~495&ndash;570 nm &middot; Hex: #00CC00</div>
+      <p>Green sits at the center of the visible spectrum and is the color most associated with nature. In many languages, green and blue were historically treated as a single color (called "grue" by linguists). Green pigments were notoriously difficult and dangerous to manufacture.</p>
+      <ul>
+        <li>Scheele's Green (18th century) contained arsenic and reportedly poisoned people, possibly including Napoleon.</li>
+        <li>The human eye can distinguish more shades of green than any other color.</li>
+        <li>Green was considered interchangeable with blue in many ancient languages.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#0044ff;">&#127754;</div>
+    <div class="color-info">
+      <h2 style="color:#4488ff;">Blue <span class="order-badge">Named 5th</span></h2>
+      <div class="subtitle">Wavelength: ~450&ndash;495 nm &middot; Hex: #0044FF</div>
+      <p>Blue was one of the last colors to get its own name in most languages. Ancient Greek had no basic word for blue &mdash; Homer famously described the sea as "wine-dark." True blue pigments were extremely rare and expensive in the ancient world.</p>
+      <ul>
+        <li>Lapis lazuli (ultramarine) was more valuable than gold in medieval Europe.</li>
+        <li>The Egyptians were the first civilization to produce a synthetic blue pigment (~2200 BC).</li>
+        <li>Blue is consistently the world's most popular favorite color in surveys.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#4b0082;">&#128302;</div>
+    <div class="color-info">
+      <h2 style="color:#7b52ab;">Indigo <span class="order-badge">Debated &mdash; Newton added it for symmetry</span></h2>
+      <div class="subtitle">Wavelength: ~420&ndash;450 nm &middot; Hex: #4B0082</div>
+      <p>Indigo is the most controversial rainbow color. Newton originally identified five colors, then added indigo and orange to make seven &mdash; possibly to match the seven musical notes. Many modern color scientists argue indigo is not distinct enough from blue and violet to warrant inclusion.</p>
+      <ul>
+        <li>The indigo dye plant was one of the most valuable trade commodities for centuries.</li>
+        <li>Newton may have been influenced by his interest in mysticism and the number 7.</li>
+        <li>Most modern rainbow depictions quietly drop indigo.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="color-card">
+    <div class="color-swatch" style="background:#8f00ff;">&#128156;</div>
+    <div class="color-info">
+      <h2 style="color:#af55ff;">Violet <span class="order-badge">Named late &mdash; often grouped with blue/purple</span></h2>
+      <div class="subtitle">Wavelength: ~380&ndash;420 nm &middot; Hex: #8F00FF</div>
+      <p>Violet has the shortest wavelength and highest energy of all visible light. It sits at the inner edge of the rainbow. Historically, the distinction between violet and purple is that violet is a spectral color (it appears in the rainbow), while purple is a mix of red and blue that does not exist in the spectrum.</p>
+      <ul>
+        <li>Tyrian purple dye (close to violet) was so expensive that it became reserved for royalty.</li>
+        <li>Beyond violet lies ultraviolet &mdash; invisible to humans but visible to bees and some birds.</li>
+        <li>Violet light refracts the most through a prism, bending at the sharpest angle.</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
